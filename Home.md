@@ -24,31 +24,31 @@ And your creatures start to fight automatically if they get close to enemy creat
 
 
 ##Level Design
-
+Getting bigger creature gradually become more difficult as your view get view.
 
 ##Technical
 
-Controls:
+###Controls
 Tapping somewhere on screen gather your creatures.
 
-Scenes:
-My game have 1 scene!  
-First view is where you can watch creatures you got.
-The view has two button.
-
-*Gacha button - Paying you coin, you can get new creatures randomly.
-*Battle button - you start to battle in this scene.
+###Scenes
+* TitleScene
+* MainScene (menu, battle)
+ * Gacha button - Paying you coin, you can get new creatures randomly.
+ * Battle button - you start to battle in this scene.
+ * Life - your life decrease when you battle.
+ * ScaleBar - this indicates measure of your world length
 
 
 
 ##MVP Milestones
 
-Week 1 (7/13 - 7/17/2015)
+###Week 1 (7/13 - 7/17/2015)
 
-Week 2 (7/20 - 7/24/2015) - **
+###Week 2 (7/20 - 7/24/2015) - **
 
-Week 3 (7/27 - 7/31/2015)
+###Week 3 (7/27 - 7/31/2015)
 
-Week 4 (8/3 - 8/7/2014) - **
+###Week 4 (8/3 - 8/7/2014) - **
 
-Week 5 (8/10 - 8/14/2014)
+###Week 5 (8/10 - 8/14/2014)
