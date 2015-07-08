@@ -1,12 +1,14 @@
 #Game Design
 
 ##Objective
-**A goal of my game is expanding your world.**
+**big world**
+*A goal of my game is expanding your world.*
 
-In the first part  of the game, you have a ant, and your view is very small.
+In the first part  of the game, you have a ant, and your range of vision is very small.
+You fight with enemy creatures, and you can get coin.
 You can get various kind of creature randomly with paying your coin.
 When you can get big creature fortunately, your view expand.
-In the last part of the game, you can see the world.
+In the last part of the game, you can see all over the world.
 
 
 ##Gameplay Mechanics
