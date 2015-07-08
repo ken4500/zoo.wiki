@@ -19,13 +19,36 @@ If you get biggest create in the creatures you have, your view expand, and you c
 
 How to fight enemy creatures is simeple too.
 
-Enemy come form edge of screen. Your creatures start to fight automatically if they get close to enemy creatures.
-And tapping somewhere on screen gather your creatures.
+Enemy come form edge of screen. Tapping somewhere on screen gather your creatures.
+And your creatures start to fight automatically if they get close to enemy creatures.
 
 
 ##Level Design
 
+
 ##Technical
+
+Controls:
+Tapping somewhere on screen gather your creatures.
+
+Scenes:
+My game have 1 scene!  
+First view is where you can watch creatures you got.
+The view has two button.
+
+*Gacha button - Paying you coin, you can get new creatures randomly.
+*Battle button - you start to battle in this scene.
+
 
 
 ##MVP Milestones
+
+Week 1 (7/13 - 7/17/2015)
+
+Week 2 (7/20 - 7/24/2015) - **
+
+Week 3 (7/27 - 7/31/2015)
+
+Week 4 (8/3 - 8/7/2014) - **
+
+Week 5 (8/10 - 8/14/2014)
