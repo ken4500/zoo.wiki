@@ -1,7 +1,7 @@
 #Game Design
 
 ##Objective
-A Goal of my game is expanding your world.
+**A goal of my game is expanding your world.**
 
 In the first part  of the game, you have a ant, and your view is very small.
 You can get various kind of creature randomly with paying your coin.
