@@ -39,7 +39,24 @@ Tapping somewhere on screen gather your creatures.
  * Life - your life decrease when you battle.
  * ScaleBar - this indicates measure of your world length
 
-
+###Class/CCBs
+* Scene
+ * title scene
+ * main scene
+* Node/Sprites
+ * AbstractCreature (abstract superclass)
+  * Ant
+  * Beetle
+  * Dog
+  * etc
+ * Gacha
+ * 
+* other class
+ * UserDataManager
+ * WorldManager
+ * NetworkManger
+ * SoundManager
+ * Length
 
 ##MVP Milestones
 
