@@ -5,7 +5,7 @@
 
 In the first part  of the game, you have a ant, and your view is very small.
 You can get various kind of creature randomly with paying your coin.
-If you are lucky, you can get big creature, and your view expand.
+When you can get big creature fortunately, your view expand.
 In the last part of the game, you can see the world.
 
 
