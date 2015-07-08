@@ -43,12 +43,29 @@ Tapping somewhere on screen gather your creatures.
 
 ##MVP Milestones
 
-###Week 1 (7/13 - 7/17/2015)
+###Week 1 (7/13 - 7/17/2015) - finishing MVP
+* implement main scene
+ * get creature
+ * expand view
+ * controll system that tapping gather you creatures
 
-###Week 2 (7/20 - 7/24/2015) - **
+###Week 2 (7/20 - 7/24/2015) - finishing a playable build
+* implement battle
+ * emerge enemy creatures
+ * Your creatures fight the enemies automatically when they get close.
 
 ###Week 3 (7/27 - 7/31/2015)
+* implement multiplay battle
 
-###Week 4 (8/3 - 8/7/2014) - **
+*TODO:I have no idea about multiplay battle*
 
-###Week 5 (8/10 - 8/14/2014)
+###Week 4 (8/3 - 8/7/2014) - finishing core game play
+*increase contents and level design
+ * prepare 50 kind of creature
+ * adjust gacha probability
+ * adjust enemy power
+
+###Week 5 (8/10 - 8/14/2014) - polish the game
+* animation
+* effect
+* level design
