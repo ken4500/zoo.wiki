@@ -67,6 +67,7 @@ Tapping somewhere on screen gather your creatures.
  * get creature
  * expand view
  * controll system that tapping gather you creatures
+* implement tutorial
 
 ###Week 2 (7/20 - 7/24/2015) - finishing a playable build
 * implement battle
