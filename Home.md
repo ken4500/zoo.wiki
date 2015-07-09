@@ -31,7 +31,8 @@ Getting bigger creature gradually become more difficult as your view get view.
 ##Technical
 
 ###Controls
-Tapping somewhere on screen gather your creatures.
+* Tapping somewhere on screen gather your creatures when you are fighting with enemy
+* Tapping box create a new creature
 
 ###Scenes
 * TitleScene
