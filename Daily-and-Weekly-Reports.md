@@ -1,5 +1,9 @@
 # This week's plan
-(Milestone for the week)
+* implement main scene
+ * get creature
+ * expand view
+ * controll system that tapping gather you creatures
+* implement tutorial
 
 # Daily Review
 ## Mon
