@@ -7,10 +7,10 @@
 
 # Daily Review
 ## Mon
-* Liked
-* Learned
-* Lacked
-* Longed for
+* Liked  almost implemented of basic class
+* Learned -
+* Lacked  implement of basic class
+* Longed for I want to finish designing of architecture
 
 ## Tue
 * Liked -
