@@ -19,10 +19,10 @@
 * Longed for - 
 
 ## Wed
-* Liked -
-* Learned -
-* Lacked -
-* Longed for -
+* Liked - finished basic function(creating creature, zooming out map)
+* Learned - how to use json editor, particle designer2
+* Lacked - I have to finish tutorial this week
+* Longed for - I want to fix design of multiplay mode
 
 ## Thu
 * Liked -
