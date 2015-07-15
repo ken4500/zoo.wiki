@@ -7,15 +7,15 @@
 
 # Daily Review
 ## Mon
-* Liked  almost implemented of basic class
+* Liked -  almost implemented of basic class
 * Learned -
-* Lacked  implement of basic class
-* Longed for I want to finish designing of architecture
+* Lacked - implement of basic class
+* Longed for - I want to finish designing of architecture
 
 ## Tue
-* Liked ice cream 
-* Learned how to calc duration of timeline animation in code. And frisbee rule!:)
-* Lacked implement transition between mapA and mapB
+* Liked - ice cream 
+* Learned - how to calc duration of timeline animation in code. And frisbee rule!:)
+* Lacked - implement transition between mapA and mapB
 * Longed for - 
 
 ## Wed
