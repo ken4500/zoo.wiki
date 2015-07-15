@@ -13,10 +13,10 @@
 * Longed for I want to finish designing of architecture
 
 ## Tue
-* Liked -
-* Learned -
-* Lacked -
-* Longed for -
+* Liked ice cream 
+* Learned how to calc duration of timeline animation in code. And frisbee rule!:)
+* Lacked implement transition between mapA and mapB
+* Longed for - 
 
 ## Wed
 * Liked -
