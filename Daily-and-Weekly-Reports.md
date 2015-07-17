@@ -25,10 +25,10 @@
 * Longed for - I want to fix design of multiplay mode
 
 ## Thu
-* Liked -
-* Learned -
-* Lacked -
-* Longed for -
+* Liked - finished story ui and function
+* Learned - none
+* Lacked - none
+* Longed for - I want to finish tutorial
 
 ## Fri
 * Liked -
