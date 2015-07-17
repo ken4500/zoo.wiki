@@ -31,10 +31,10 @@
 * Longed for - I want to finish tutorial
 
 ## Fri
-* Liked -
-* Learned -
-* Lacked -
-* Longed for -
+* Liked - Wifi in makeschool was working
+* Learned - how to make UI with sketch
+* Lacked - I have not finished implementation of tutorial. I will do this weekend.
+* Longed for - none
 
 ## Week Review
 Did you accomplish your goals for the week?  Why or why not?
