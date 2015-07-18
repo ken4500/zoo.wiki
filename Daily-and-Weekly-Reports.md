@@ -37,4 +37,7 @@
 * Longed for - none
 
 ## Week Review
-Did you accomplish your goals for the week?  Why or why not?
+I have done main function of creating creatures and zooming out map.
+But I have not done implementation of tutorial because I have not done battle mode.
+I guess I should make battle mode before making tutorial.
+Next week I start to make battle mode so that tutorial will be finished.
