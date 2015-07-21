@@ -1,22 +1,24 @@
 # This week's plan
-* implement main scene
- * get creature
- * expand view
- * controll system that tapping gather you creatures
-* implement tutorial
+GDD says this week plan is below
+* implement battle
+ * emerge enemy creatures
+ * Your creatures fight the enemies automatically when they get close.
+
+And I have had a last week task yet. So I'll do that!
+* tutorial
 
 # Daily Review
 ## Mon
-* Liked      - 
-* Learned    - 
-* Lacked     - 
+* Liked      - almost done main battle logic 
+* Learned    - how to use rapid json in detail
+* Lacked     - effect of battle
 * Longed for - 
 
 ## Tue
-* Liked      - 
+* Liked      - finish tutorial
 * Learned    - 
-* Lacked     - 
-* Longed for - 
+* Lacked     - cool effect
+* Longed for - I wish make cool effect
 
 ## Wed
 * Liked      - 
