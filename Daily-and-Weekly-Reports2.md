@@ -12,19 +12,19 @@ And I have had a last week task yet. So I'll do that!
 * Liked      - almost done main battle logic 
 * Learned    - how to use rapid json in detail
 * Lacked     - effect of battle
-* Longed for - 
+* Longed for - none
 
 ## Tue
 * Liked      - finish tutorial
-* Learned    - 
+* Learned    - none
 * Lacked     - cool effect
 * Longed for - I wish make cool effect
 
 ## Wed
-* Liked      - 
-* Learned    - 
-* Lacked     - 
-* Longed for - 
+* Liked      - finish function of saving user status
+* Learned    - none
+* Lacked     - time
+* Longed for - noen
 
 ## Thu
 * Liked      - 
