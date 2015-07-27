@@ -27,15 +27,19 @@ And I have had a last week task yet. So I'll do that!
 * Longed for - noen
 
 ## Thu
-* Liked      - 
-* Learned    - 
-* Lacked     - 
-* Longed for - 
+* Liked      - made coin effect like mario
+* Learned    - skill of making animation with cocos studio
+* Lacked     - none
+* Longed for - cocos studio become more useful tool
 
 ## Fri
-* Liked      - 
-* Learned    - 
-* Lacked     - 
-* Longed for - 
+* Liked      - finish title scene
+* Learned    - transition a scene to another scene. how to localized Japanese and English
+* Lacked     - none 
+* Longed for - none
 
 ## Week Review
+I finished battle system on my schedule.
+In addition I made animation and effect.
+I think animation is more important than I thought in game.
+I have learned the importance and skill this week.
