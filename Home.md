@@ -77,8 +77,10 @@ Getting bigger creature gradually become more difficult as your view get view.
 
 ###Week 3 (7/27 - 7/31/2015)
 * implement multiplay battle
+ * make lobby
+ * design network protocol
+ * make another world for multiplay battle
 
-*TODO:I have no idea about multiplay battle*
 
 ###Week 4 (8/3 - 8/7/2014) - finishing core game play
 *increase contents and level design
