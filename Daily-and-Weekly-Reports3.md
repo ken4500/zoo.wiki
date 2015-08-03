@@ -28,9 +28,12 @@ I'm going to implement mutiplay buttle
 * Longed for - I'm gonna fix the bugs completly
 
 ## Fri
-* Liked      - 
-* Learned    - 
-* Lacked     - 
-* Longed for - 
+* Liked      - none
+* Learned    - none
+* Lacked     - I have a little time for implement. So I haven't finished multiplay battle... 
+* Longed for - I'll finish it this weekend
 
 ## Week Review
+I was going to finish multiplay battle.
+It's more difficult than I thought.
+I have to finish it this weekend because I'll do level design next week.
