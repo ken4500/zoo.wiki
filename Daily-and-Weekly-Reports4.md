@@ -8,16 +8,16 @@
 
 # Daily Review
 ## Mon
-* Liked      - 
-* Learned    - 
-* Lacked     - 
-* Longed for - 
+* Liked      - implement encyclopedia function. I was going to make it if I have a time
+* Learned    - none
+* Lacked     - level design
+* Longed for - ship my game in this week
 
 ## Tue
-* Liked      - 
-* Learned    - 
-* Lacked     - 
-* Longed for - 
+* Liked      - My sister have finished to draw all animal picture.
+* Learned    - none
+* Lacked     - level design
+* Longed for - none
 
 ## Wed
 * Liked      - 
