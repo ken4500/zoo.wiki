@@ -20,7 +20,7 @@
 * Longed for - none
 
 ## Wed
-* Liked      - none
+* Liked      - I have fixed many bugs
 * Learned    - none
 * Lacked     - time to implement
 * Longed for - none
