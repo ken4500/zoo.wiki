@@ -20,16 +20,16 @@
 * Longed for - none
 
 ## Wed
-* Liked      - 
-* Learned    - 
-* Lacked     - 
-* Longed for - 
+* Liked      - none
+* Learned    - none
+* Lacked     - time to implement
+* Longed for - none
 
 ## Thu
-* Liked      - 
-* Learned    - 
-* Lacked     - 
-* Longed for - 
+* Liked      - almost complete!
+* Learned    - how to change sound effect
+* Lacked     - none
+* Longed for - I wish ship my game this week
 
 ## Fri
 * Liked      - 
