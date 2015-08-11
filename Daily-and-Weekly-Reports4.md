@@ -32,9 +32,11 @@
 * Longed for - I wish ship my game this week
 
 ## Fri
-* Liked      - 
-* Learned    - 
-* Lacked     - 
-* Longed for - 
+* Liked      - I have finished core game. I was making screenshot, icon, and so on for applying for App store. 
+* Learned    - How to apply for App store
+* Lacked     - none
+* Longed for - pass the review in App store
 
 ## Week Review
+I have finished my game although I have many function I want to make.
+I'm gonna to ship my game this week!
